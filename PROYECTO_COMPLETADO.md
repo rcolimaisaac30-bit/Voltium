@@ -1,12 +1,3 @@
-# ✅ VOLTIUM Flutter - Proyecto Completado
-
-## 🎉 ¡Traducción Exitosa!
-
-Tu aplicación VOLTIUM ha sido completamente traducida de Python/Flet a Flutter/Dart.
-
----
-
-## 📁 Archivos Creados
 
 ### Estructura del Proyecto:
 ```
